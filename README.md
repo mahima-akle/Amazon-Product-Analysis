@@ -7,7 +7,7 @@ End-to-end data analysis and interactive dashboard project exploring **1,351 Ama
 ## Project Overview
 
 This repository presents a structured retail analytics workflow—from raw dataset cleaning and exploratory pivot analysis in Excel to interactive visual storytelling in Power BI—to uncover pricing patterns, discount strategies, category distribution, and customer rating behavior.
-![Amazon Product Analysis Dashboard](Power%20BI/dashboard_preview.png)
+![Amazon Product Analysis Dashboard](Power%20BI/Dashboard_Preview.png)
 ---
 
 ## Repository Structure
